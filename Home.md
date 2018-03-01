@@ -41,3 +41,10 @@ Image recognition screen shot
 Converting image to text
 
 ![](https://github.com/spriyankag/LAB-3/blob/master/DOCUMENTATION/Output.PNG)
+
+
+References:
+
+https://developers.google.com/identity/protocols/OpenIDConnect
+
+https://developers.google.com/vision/text-overview
